@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kitchen Candle entry for make.fun: writes the recipe to /output/entry.txt."""
+"""Kitchen Candle entry for make.fun: writes the 893-char recipe to /output/entry.txt."""
 
 import os
 
